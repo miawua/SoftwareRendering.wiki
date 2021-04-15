@@ -9,4 +9,4 @@ MSRenderer 是为了巩固图形学基础知识而创建的项目，目的是将
 
 这里将记录完成 MSRenderer 的主要知识，包括一些实现细节。
 
-<img src="https://github.com/miawua/SoftwareRendering/blob/main/img/fin.jpg" height="240px" width="240px" />
+<img src="https://github.com/miawua/SoftwareRendering/blob/main/img/fin.jpg" height="440px" width="440px" /><img src="https://github.com/miawua/SoftwareRendering/blob/main/img/fin2.jpg" height="440px" width="440px" />
